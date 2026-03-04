@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Space Defender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1></h1>
+</header>
+
+<main>
+    <section id="menu">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pauză</button>
+        <button id="modeBtn">Neon Mode</button>
+    </section>
+
+    <section id="hud">
+        <div>Scor: <span id="score">0</span></div>
+        <div>Nivel: <span id="level">1</span></div>
+        <div>FPS: <span id="fps">0</span></div>
+        <div class="hp-container">
+            <div id="hpBar"></div>
+        </div>
+    </section>
+
+    <canvas id="gameCanvas"></canvas>
+</main>
+
+<footer>
+    <p>Proiect Canvas 2026</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
